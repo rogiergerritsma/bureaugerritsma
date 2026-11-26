@@ -548,3 +548,6 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding: 5
 .logo-vol { padding: 0; overflow: hidden; border: none; }
 .logo-vol img { width: 100% !important; height: 100% !important; object-fit: cover; display: block; }
 .initiatief-logo.logo-vol { border-radius: 12px; }
+/* AI-oefencoach (26-11-2026) en vijf ventures op home */
+.v-oefencoach { --v-kleur: #1E5B45; }
+@media (min-width: 1001px) { .venture-grid { grid-template-columns: repeat(5, 1fr); gap: 16px; } .venture-kaart { padding: 24px 18px 20px; } }
