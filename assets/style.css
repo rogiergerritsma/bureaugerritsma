@@ -551,3 +551,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding: 5
 /* AI-oefencoach (26-11-2026) en vijf ventures op home */
 .v-oefencoach { --v-kleur: #1E5B45; }
 @media (min-width: 1001px) { .venture-grid { grid-template-columns: repeat(5, 1fr); gap: 16px; } .venture-kaart { padding: 24px 18px 20px; } }
+/* Eindexamen trainen (29-11-2026); zes ventures op home: 3 x 2 */
+.v-eindexamen { --v-kleur: #2A1E5C; }
+:root[data-thema="donker"] .v-eindexamen { --v-kleur: #A99BE0; }
+@media (min-width: 1001px) { .venture-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; } .venture-kaart { padding: 26px 22px 22px; } }
