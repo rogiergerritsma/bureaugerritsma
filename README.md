@@ -1,15 +1,25 @@
 # Bureau Gerritsma — statische site
 
-Zes platte HTML-pagina's, geen build-stap, geen CMS. Gehost op GitHub Pages vanuit deze repo.
+Platte HTML-pagina's, geen build-stap, geen CMS. Gehost op GitHub Pages vanuit deze repo.
 
-## Bestanden
-- `index.html` — home
-- `diensten.html` — diensten
+## Pagina's
+Zeven pagina's in het menu en in `sitemap.xml`:
+- `index.html` (`/`) — home: Vastgoed · Technologie · Governance
+- `vastgoed.html` — vastgoed
+- `technologie-ai.html` — technologie en AI (incl. Paraaf, de AI-native ontwikkelstraat)
+- `governance.html` — governance en het PARAAF-kader
+- `ventures.html` — ventures en innovatie (o.a. LegendMatch en Bureau Fundament; logo's in `assets/initiatieven/`)
 - `over.html` — over Rogier
 - `contact.html` — contact
-- `privacybeleid.html` — **conceptversie, nog te laten checken door een jurist**
+
+Daarnaast:
+- `privacybeleid.html` — privacyverklaring (footer), **conceptversie, nog te laten checken door een jurist**
+- Doorstuurpagina's (meta refresh + canonical, niet in de sitemap): `diensten.html` → `/`, `initiatieven.html` → `ventures.html`, `ai-ontwikkelstraat.html` → `technologie-ai.html`, plus de oude WordPress-adressen (zie Vindbaarheid).
+
+## Bestanden
 - `assets/style.css` — alle styling
-- `assets/rogier-foto.png` — portretfoto (origineel); de site gebruikt `rogier-foto-340/480/700.webp`. Nieuwe foto: maak die drie WebP-formaten opnieuw.
+- `assets/rogier-foto.png` — portretfoto (origineel); de site gebruikt `rogier-foto-340/480/700.webp`. Nieuwe foto: maak die drie WebP-formaten opnieuw. `rogier-rond-240/480.webp` is de ronde variant.
+- `assets/hero-gracht-900/1280/1774.webp` — headerfoto
 
 ## Live zetten (GitHub Pages)
 
@@ -22,13 +32,11 @@ Vanaf november 2026 draait de site op **GitHub Pages** (gratis, statisch). Plesk
 **Cache:** bij een wijziging in `assets/style.css` het versienummer in de link verhogen (`style.css?v=JJJJMMDDx`) op alle pagina's, anders tonen browsers de oude opmaak.
 
 ## Bestanden (aanvulling)
-- `ai-ontwikkelstraat.html` — expertisepagina Paraaf (AI-native ontwikkelstraat)
 - `assets/menu.js` — hamburgermenu op mobiel
 - `assets/thema.js` — donker thema: volgt de systeeminstelling, themaknop legt keuze vast in localStorage (`bg_thema`); `assets/logo-op-donker.svg` is het logo voor donkere achtergrond
 - `assets/cookies.js` — cookiebalk en Google Analytics na toestemming
 - `assets/analytics.js` — laadt Google Analytics pas na toestemming (was inline script)
 - `assets/fonts.css` + `assets/fonts/` — zelf gehoste lettertypen Inter en Source Serif 4 (geen Google Fonts meer)
-- `.htaccess` — security headers voor de oude Plesk-hosting; mag weg zodra de site op GitHub Pages draait
 
 ## Security headers
 GitHub Pages kan geen eigen headers sturen. Daarom staat de Content-Security-Policy als `<meta>`-tag in de `<head>` van **elke pagina** (zelfde tekst overal). Die staat alleen scripts, stijlen en fonts van de eigen site toe (plus Google Analytics na toestemming). Daarom:
