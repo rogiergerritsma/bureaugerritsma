@@ -555,3 +555,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding: 5
 .v-eindexamen { --v-kleur: #2A1E5C; }
 :root[data-thema="donker"] .v-eindexamen { --v-kleur: #A99BE0; }
 @media (min-width: 1001px) { .venture-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; } .venture-kaart { padding: 26px 22px 22px; } }
+/* jouwtaxateur.nl (14-12-2026); zeven ventures op home: 4 eigen labels boven, 3 ondernemingen onder */
+.v-jouwtaxateur { --v-kleur: #173b2e; }
+:root[data-thema="donker"] .v-jouwtaxateur { --v-kleur: #7fc19c; }
+@media (min-width: 1001px) { .venture-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; } .venture-kaart { padding: 24px 20px 20px; } }
